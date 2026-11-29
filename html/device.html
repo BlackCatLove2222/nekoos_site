@@ -49,7 +49,7 @@
               <a class="btn btn-ghost" href="#notes">導入前の注意</a>
               <a class="btn btn-ghost" href="#" id="d-installer" hidden>Webインストーラ（UIプレビュー）</a>
             </div>
-            <p class="muted">※ 正式版 1.0 は本日 22:22 に GitHub Releases で公開予定です。公開まではダウンロードできません。</p>
+            <p class="muted">※ 正式版 1.0 を GitHub Releases で公開中です。ダウンロードは対応端末のページからどうぞ。</p>
           </article>
 
           <aside class="device-card" aria-label="端末イメージ">
@@ -72,7 +72,7 @@
 
       <section id="about">
         <h2>この端末について</h2>
-        <div class="note" id="d-about">nekoOS は、日常利用のじゃまをしない範囲で「自分の端末らしく」仕上げていく個人プロジェクトです。Pixel 2 XL 版は、まず安定して起動し、更新できる土台を作ることを目標にしています。正式版 1.0 を本日 22:22 に GitHub Releases で公開予定です。</div>
+        <div class="note" id="d-about">nekoOS は、日常利用のじゃまをしない範囲で「自分の端末らしく」仕上げていく個人プロジェクトです。Pixel 2 XL 版は、まず安定して起動し、更新できる土台を作ることを目標にしています。正式版 1.0 を GitHub Releases で公開中です。</div>
       </section>
 
       <section id="download">
@@ -81,12 +81,21 @@
           <div>
             <div class="eyebrow" style="color:#ffd2e1">Latest build</div>
             <h3 style="margin:6px 0 8px; font-size:24px;" id="dl-file">nekoOS-1.0-20261129-OFFICIAL-taimen.zip</h3>
-            <p style="margin:0 0 12px; color:#ffe7ef;" id="dl-meta">正式版 1.0 は本日 22:22 に GitHub Releases で公開予定です。公開まではダウンロードできません。</p>
+            <p style="margin:0 0 12px; color:#ffe7ef;" id="dl-meta">サイズ: 1,069,803,709 バイト / 対象: Pixel 2 XL (taimen)</p>
             <div class="hash">SHA-256: <code id="dl-hash">26f770dd4628e54da04ec49ccf62eda7a03e8bbfcbfa753cc3996cd6ccfa523c</code></div>
           </div>
-          <a class="btn btn-primary" href="#" aria-disabled="true" id="dl-btn">ダウンロードはまだありません</a>
+          <a class="btn btn-primary" href="https://github.com/BlackCatLove2222/nekoOS-OTA/releases/download/1.0-20261129/nekoOS-1.0-20261129-OFFICIAL-taimen.zip" id="dl-btn">ダウンロード</a>
         </div>
-        <p class="muted">公開時刻（22:22）にダウンロードリンクを有効化します。</p>
+        <p class="muted">導入前に SHA-256 が一致するか確認してください。</p>
+      </section>
+
+      <section id="gapps">
+        <h2>GApps について</h2>
+        <div class="note" id="d-gapps-body">nekoOS 本体に Google アプリは含まれていません。Google サービスを使う場合は、まず KernelSU-Next マネージャ（ドライバはカーネルに内蔵、アプリは非同梱）を入れて root を有効化し、LiteGapps 等の systemless GApps を KernelSU モジュールとして入れた後に、neko_gapps_bind を入れて再起動してください。bind モジュール自体に Google のソフトは含まれておらず、入れた GApps のマウント方法をこの機種で動く形に変えるだけです。</div>
+        <div class="actions" style="margin-top:12px;">
+          <a class="btn btn-primary" id="d-gapps-btn" href="https://github.com/BlackCatLove2222/nekoOS-OTA/releases/tag/gapps-bind-v1.1">neko_gapps_bind v1.1（GitHub Releases）</a>
+          <a class="btn" id="d-gapps-btn2" href="https://github.com/BlackCatLove2222/nekoOS-OTA/releases/download/1.0-20261129/KernelSU_Next_dev_33555.apk">KernelSU-Next マネージャ（dev 33555）</a>
+        </div>
       </section>
 
       <!-- 導入前の注意: OS 全体共通。項目は site.json の notes が正 -->
@@ -102,7 +111,7 @@
       <section id="changelog">
         <h2>更新履歴</h2>
         <div class="timeline" id="d-changelog">
-          <article class="card entry"><div class="date">2026-11-29</div><div><h3>nekoOS 1.0 リリース</h3><p>LineageOS 22.2 / Android 15 ベースの初回安定版（OFFICIAL）。本日 22:22 に GitHub Releases で公開予定です。GApps は別途 neko_gapps_bind モジュールで導入します。povo 2.0 の SIM は登録できない既知の問題があります。</p></div></article>
+          <article class="card entry"><div class="date">2026-11-29</div><div><h3>nekoOS 1.0 リリース</h3><p>LineageOS 22.2 / Android 15 ベースの初回安定版（OFFICIAL）。GitHub Releases で公開しました。GApps は別途 neko_gapps_bind モジュールで導入します。povo 2.0 の SIM は登録できない既知の問題があります。</p></div></article>
           <article class="card entry"><div class="date">2026-11-27</div><div><h3>nekoOS 0.5.4 リリース</h3><p>LineageOS 22.2 / Android 15 ベースのベータ／個人ビルド。Pixel 2 XL（taimen）のみ対応。公開ダウンロードはまだありません。</p></div></article>
         </div>
       </section>
@@ -112,9 +121,9 @@
   <footer>
     <div class="wrap">
       <p>nekoOS は個人プロジェクトです。Android、Google Pixel、LineageOS の名称は各権利者に帰属します。</p>
-      <p>配布時にはカーネルソースとライセンス表示へのリンクをここに掲載します。</p>
+      <p>カーネルソース（GPL）: <a href="https://github.com/BlackCatLove2222/android_kernel_google_wahoo">android_kernel_google_wahoo（GitHub）</a></p>
     </div>
   </footer>
-  <script src="js/device.js?v=20261129-1"></script>
+  <script src="js/device.js?v=20261129-2"></script>
 </body>
 </html>

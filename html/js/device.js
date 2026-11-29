@@ -31,6 +31,27 @@ function render(d) {
   } else {
     inst.hidden = true;
   }
+  var gp = d.gapps || null;
+  var gsec = el("gapps");
+  if (gp && gp.url) {
+    if (gp.body) el("d-gapps-body").textContent = gp.body;
+    var gbtn = el("d-gapps-btn");
+    gbtn.href = gp.url;
+    if (gp.label) gbtn.textContent = gp.label;
+    var gbtn2 = el("d-gapps-btn2");
+    if (gbtn2) {
+      if (gp.managerUrl) {
+        gbtn2.href = gp.managerUrl;
+        if (gp.managerLabel) gbtn2.textContent = gp.managerLabel;
+        gbtn2.hidden = false;
+      } else {
+        gbtn2.hidden = true;
+      }
+    }
+    if (gsec) gsec.hidden = false;
+  } else if (gsec) {
+    gsec.hidden = true;
+  }
   var dl = d.download || null;
   var btn = el("dl-btn");
   if (dl && dl.file) {

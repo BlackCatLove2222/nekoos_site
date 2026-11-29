@@ -16,12 +16,12 @@
         "Device: taimen",
         "Status: Stable"
       ],
-      "about": "nekoOS は、日常利用のじゃまをしない範囲で「自分の端末らしく」仕上げていく個人プロジェクトです。Pixel 2 XL 版は、まず安定して起動し、更新できる土台を作ることを目標にしています。正式版 1.0 を本日 22:22 に GitHub Releases で公開予定です。",
+      "about": "nekoOS は、日常利用のじゃまをしない範囲で「自分の端末らしく」仕上げていく個人プロジェクトです。Pixel 2 XL 版は、まず安定して起動し、更新できる土台を作ることを目標にしています。正式版 1.0 を GitHub Releases で公開中です。",
       "changelog": [
         {
           "date": "2026-11-29",
           "title": "nekoOS 1.0 リリース",
-          "body": "LineageOS 22.2 / Android 15 ベースの初回安定版（OFFICIAL）。本日 22:22 に GitHub Releases で公開予定です。GApps は別途 neko_gapps_bind モジュールで導入します。povo 2.0 の SIM は登録できない既知の問題があります。"
+          "body": "LineageOS 22.2 / Android 15 ベースの初回安定版（OFFICIAL）。GitHub Releases で公開しました。GApps は別途 neko_gapps_bind モジュールで導入します。povo 2.0 の SIM は登録できない既知の問題があります。"
         },
         {
           "date": "2026-11-27",
@@ -35,8 +35,17 @@
       },
       "download": {
         "file": "nekoOS-1.0-20261129-OFFICIAL-taimen.zip",
+        "url": "https://github.com/BlackCatLove2222/nekoOS-OTA/releases/download/1.0-20261129/nekoOS-1.0-20261129-OFFICIAL-taimen.zip",
         "size": "1,069,803,709 バイト",
         "sha256": "26f770dd4628e54da04ec49ccf62eda7a03e8bbfcbfa753cc3996cd6ccfa523c"
+      },
+      "gapps": {
+        "title": "GApps について",
+        "body": "nekoOS 本体に Google アプリは含まれていません。Google サービスを使う場合は、まず KernelSU-Next マネージャ（ドライバはカーネルに内蔵、アプリは非同梱）を入れて root を有効化し、LiteGapps 等の systemless GApps を KernelSU モジュールとして入れた後に、neko_gapps_bind を入れて再起動してください。bind モジュール自体に Google のソフトは含まれておらず、入れた GApps のマウント方法をこの機種で動く形に変えるだけです。",
+        "label": "neko_gapps_bind v1.1（GitHub Releases）",
+        "url": "https://github.com/BlackCatLove2222/nekoOS-OTA/releases/tag/gapps-bind-v1.1",
+        "managerLabel": "KernelSU-Next マネージャ（dev 33555）",
+        "managerUrl": "https://github.com/BlackCatLove2222/nekoOS-OTA/releases/download/1.0-20261129/KernelSU_Next_dev_33555.apk"
       }
     }
   ]
