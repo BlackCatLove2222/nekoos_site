@@ -30,8 +30,8 @@
         }
       ],
       "installer": {
-        "url": "update/",
-        "label": "Webインストーラ（UIプレビュー）"
+        "url": "https://blackcatlove2222.github.io/nekoos-installer/",
+        "label": "Webインストーラ"
       },
       "download": {
         "file": "nekoOS-1.0-20261129-OFFICIAL-taimen.zip",
