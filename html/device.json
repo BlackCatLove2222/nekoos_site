@@ -5,8 +5,8 @@
       "name": "Pixel 2 XL",
       "codename": "taimen",
       "maker": "Google",
-      "version": "0.5.4",
-      "status": "Beta",
+      "version": "1.0",
+      "status": "Stable",
       "base": "LineageOS 22.2",
       "theme": "Pink #F77CA9 / Paw",
       "lead": "LineageOS 22.2（Android 15）をベースにした、Pixel 2 XL 向けの小さなカスタム OS プロジェクト。KernelSU-Next や OTA 更新、nekoOS らしいピンクのテーマを少しずつ育てています。",
@@ -14,10 +14,15 @@
         "Android 15",
         "LineageOS 22.2 base",
         "Device: taimen",
-        "Status: Beta"
+        "Status: Stable"
       ],
-      "about": "nekoOS は、日常利用のじゃまをしない範囲で「自分の端末らしく」仕上げていく個人プロジェクトです。Pixel 2 XL 版は、まず安定して起動し、更新できる土台を作ることを目標にしています。現在はベータ／個人ビルドで、公開ダウンロードはまだありません。",
+      "about": "nekoOS は、日常利用のじゃまをしない範囲で「自分の端末らしく」仕上げていく個人プロジェクトです。Pixel 2 XL 版は、まず安定して起動し、更新できる土台を作ることを目標にしています。正式版 1.0 を本日 22:22 に GitHub Releases で公開予定です。",
       "changelog": [
+        {
+          "date": "2026-11-29",
+          "title": "nekoOS 1.0 リリース",
+          "body": "LineageOS 22.2 / Android 15 ベースの初回安定版（OFFICIAL）。本日 22:22 に GitHub Releases で公開予定です。GApps は別途 neko_gapps_bind モジュールで導入します。povo 2.0 の SIM は登録できない既知の問題があります。"
+        },
         {
           "date": "2026-11-27",
           "title": "nekoOS 0.5.4 リリース",
@@ -27,6 +32,11 @@
       "installer": {
         "url": "update/",
         "label": "Webインストーラ（UIプレビュー）"
+      },
+      "download": {
+        "file": "nekoOS-1.0-20261129-OFFICIAL-taimen.zip",
+        "size": "1,069,803,709 バイト",
+        "sha256": "26f770dd4628e54da04ec49ccf62eda7a03e8bbfcbfa753cc3996cd6ccfa523c"
       }
     }
   ]

@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>nekoOS — 端末ページ</title>
   <meta name="description" content="nekoOS の端末専用ページです。">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=20261126-1">
-  <link rel="stylesheet" href="css/style.css?v=20261126-1">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=20261129-1">
+  <link rel="stylesheet" href="css/style.css?v=20261129-1">
 </head>
 <body>
   <header>
@@ -19,7 +19,7 @@
         <a href="#notes">注意点</a>
         <a href="#changelog">更新履歴</a>
       </nav>
-      <span class="sample-pill">Beta / 個人ビルド</span>
+      <span class="sample-pill">正式版</span>
     </div>
   </header>
 
@@ -36,20 +36,20 @@
         <div class="hero-grid">
           <article class="hero-card">
             <div class="eyebrow" id="d-eyebrow">Pixel 2 XL / taimen</div>
-            <h1>neko<span class="os">OS</span> <span id="d-version">0.5.4</span></h1>
+            <h1>neko<span class="os">OS</span> <span id="d-version">1.0</span></h1>
             <p class="lead" id="d-lead">LineageOS 22.2（Android 15）をベースにした、Pixel 2 XL 向けの小さなカスタム OS プロジェクト。KernelSU-Next や OTA 更新、nekoOS らしいピンクのテーマを少しずつ育てています。</p>
             <div class="badges" id="d-badges">
               <span class="badge">Android 15</span>
               <span class="badge">LineageOS 22.2 base</span>
               <span class="badge">Device: taimen</span>
-              <span class="badge">Status: Beta</span>
+              <span class="badge">Status: Stable</span>
             </div>
             <div class="actions">
               <a class="btn btn-primary" href="#download">ビルド情報を見る</a>
               <a class="btn btn-ghost" href="#notes">導入前の注意</a>
               <a class="btn btn-ghost" href="#" id="d-installer" hidden>Webインストーラ（UIプレビュー）</a>
             </div>
-            <p class="muted">※ 現在はベータ／個人ビルドです。公開ダウンロードはまだありません。</p>
+            <p class="muted">※ 正式版 1.0 は本日 22:22 に GitHub Releases で公開予定です。公開まではダウンロードできません。</p>
           </article>
 
           <aside class="device-card" aria-label="端末イメージ">
@@ -57,7 +57,7 @@
               <div>
                 <div class="paw"><svg viewBox="0 0 64 64" aria-hidden="true"><g fill="currentColor"><ellipse cx="10.5" cy="27" rx="5" ry="7.5" transform="rotate(-24 10.5 27)"/><ellipse cx="21.5" cy="18.5" rx="5.5" ry="8" transform="rotate(-8 21.5 18.5)"/><ellipse cx="42.5" cy="18.5" rx="5.5" ry="8" transform="rotate(8 42.5 18.5)"/><ellipse cx="53.5" cy="27" rx="5" ry="7.5" transform="rotate(24 53.5 27)"/><path d="M32 33c8 0 15 7 15 14 0 7-7 10-15 10s-15-3-15-10c0-7 7-14 15-14z"/></g></svg></div>
                 <strong>nekoOS</strong>
-                <span id="d-phone-version">0.5.4</span>
+                <span id="d-phone-version">1.0</span>
               </div>
             </div>
             <div class="spec">
@@ -72,7 +72,7 @@
 
       <section id="about">
         <h2>この端末について</h2>
-        <div class="note" id="d-about">nekoOS は、日常利用のじゃまをしない範囲で「自分の端末らしく」仕上げていく個人プロジェクトです。Pixel 2 XL 版は、まず安定して起動し、更新できる土台を作ることを目標にしています。現在はベータ／個人ビルドで、公開ダウンロードはまだありません。</div>
+        <div class="note" id="d-about">nekoOS は、日常利用のじゃまをしない範囲で「自分の端末らしく」仕上げていく個人プロジェクトです。Pixel 2 XL 版は、まず安定して起動し、更新できる土台を作ることを目標にしています。正式版 1.0 を本日 22:22 に GitHub Releases で公開予定です。</div>
       </section>
 
       <section id="download">
@@ -80,20 +80,20 @@
         <div class="download">
           <div>
             <div class="eyebrow" style="color:#ffd2e1">Latest build</div>
-            <h3 style="margin:6px 0 8px; font-size:24px;" id="dl-file">公開ダウンロードはまだありません</h3>
-            <p style="margin:0 0 12px; color:#ffe7ef;" id="dl-meta">ベータ／個人ビルドです。公開ダウンロードの準備ができたら、ここに案内を掲載します。</p>
-            <div class="hash">SHA-256: <code id="dl-hash">—</code></div>
+            <h3 style="margin:6px 0 8px; font-size:24px;" id="dl-file">nekoOS-1.0-20261129-OFFICIAL-taimen.zip</h3>
+            <p style="margin:0 0 12px; color:#ffe7ef;" id="dl-meta">正式版 1.0 は本日 22:22 に GitHub Releases で公開予定です。公開まではダウンロードできません。</p>
+            <div class="hash">SHA-256: <code id="dl-hash">26f770dd4628e54da04ec49ccf62eda7a03e8bbfcbfa753cc3996cd6ccfa523c</code></div>
           </div>
           <a class="btn btn-primary" href="#" aria-disabled="true" id="dl-btn">ダウンロードはまだありません</a>
         </div>
-        <p class="muted">公開ダウンロードの準備ができたら、ここに正式なダウンロードリンクと SHA-256 を掲載します。</p>
+        <p class="muted">公開時刻（22:22）にダウンロードリンクを有効化します。</p>
       </section>
 
       <!-- 導入前の注意: OS 全体共通。項目は site.json の notes が正 -->
       <section id="notes">
         <h2>導入前の注意</h2>
         <div class="grid" id="d-notes">
-          <article class="card"><h3>ベータ版です</h3><p>一部機能は検証中です。日常利用の端末に入れる場合は、想定外の不具合がある前提でお願いします。</p></article>
+          <article class="card"><h3>既知の問題</h3><p>povo 2.0 の SIM は登録できません（モデム側で拒否されるため調査中です）。mineo S プラン（SoftBank 回線）は動作確認済みです。</p></article>
           <article class="card"><h3>バックアップ必須</h3><p>ブートローダー解錠や初期導入ではデータが消える可能性があります。大事なデータは必ず事前に保存してください。</p></article>
           <article class="card"><h3>自己責任でお願いします</h3><p>導入によって生じたトラブルについて、作者は責任を負いません。復旧手順を確認してから作業してください。</p></article>
         </div>
@@ -102,6 +102,7 @@
       <section id="changelog">
         <h2>更新履歴</h2>
         <div class="timeline" id="d-changelog">
+          <article class="card entry"><div class="date">2026-11-29</div><div><h3>nekoOS 1.0 リリース</h3><p>LineageOS 22.2 / Android 15 ベースの初回安定版（OFFICIAL）。本日 22:22 に GitHub Releases で公開予定です。GApps は別途 neko_gapps_bind モジュールで導入します。povo 2.0 の SIM は登録できない既知の問題があります。</p></div></article>
           <article class="card entry"><div class="date">2026-11-27</div><div><h3>nekoOS 0.5.4 リリース</h3><p>LineageOS 22.2 / Android 15 ベースのベータ／個人ビルド。Pixel 2 XL（taimen）のみ対応。公開ダウンロードはまだありません。</p></div></article>
         </div>
       </section>
@@ -114,6 +115,6 @@
       <p>配布時にはカーネルソースとライセンス表示へのリンクをここに掲載します。</p>
     </div>
   </footer>
-  <script src="js/device.js?v=20261127-1"></script>
+  <script src="js/device.js?v=20261129-1"></script>
 </body>
 </html>
